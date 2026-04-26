@@ -1,3 +1,5 @@
-CINaM_EQE_Processor: https://cfrouin.github.io/CINaM_EQE_Processor/
+Recap Maker : https://cfrouin.github.io/Recap_Maker/
 
-CINaM_Jsc_Organizer : https://cfrouin.github.io/CINaM_Jsc_Organizer/
+CINaM EQE Processor: https://cfrouin.github.io/CINaM_EQE_Processor/
+
+CINaM Jsc Organizer : https://cfrouin.github.io/CINaM_Jsc_Organizer/
